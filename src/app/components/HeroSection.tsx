@@ -25,23 +25,20 @@ const HeroSection = () => {
 
         {/* Logo */}
         <div className="flex justify-center mb-8 animate-fade-in" style={{ animationDelay: '0.2s' }}>
-          <Logo height={88} className="opacity-90" />
+          <Logo height={158} className="opacity-95" />
         </div>
 
-        {/* Studio name */}
-        <h1 className="font-display text-7xl sm:text-8xl md:text-9xl text-gradient animate-fade-in-up mb-4" style={{ animationDelay: '0.3s' }}>
-          7GRIM
-        </h1>
+        <h1 className="sr-only">7Grim Studio</h1>
 
         {/* Tagline */}
         <p className="font-body text-neutral-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 animate-fade-in-up leading-relaxed" style={{ animationDelay: '0.5s' }}>
-          We forge worlds from darkness. Three games in development — survival horror, open-world MMORPG, and a roguelike card game. All built from scratch.
+          We make games for the long walk home. The Brave and the Cold is a journey into a remote northern wilderness, now in development.
         </p>
 
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: '0.65s' }}>
-          <Link href="#games" className="btn-primary text-sm px-10 py-4">
-            Explore Games
+          <Link href="/games/the-brave-and-the-cold" className="btn-primary text-sm px-10 py-4">
+            Enter the Field Notes
           </Link>
           <Link href="/studio" className="btn-secondary text-sm px-10 py-4">
             About the Studio

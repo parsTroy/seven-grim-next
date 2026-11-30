@@ -14,12 +14,6 @@ const Navigation = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const games = [
-    { name: 'GRIMTIDE',   href: '/games/grimtide',   genre: 'Co-op Survival' },
-    { name: 'IRONHAVEN',  href: '/games/ironhaven',  genre: 'MMORPG' },
-    { name: 'GRIMBLIND',  href: '/games/grimblind',  genre: 'Roguelike Poker' },
-  ];
-
   return (
     <nav className={`nav-gaming fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
       isScrolled ? 'py-2' : 'py-4'
@@ -30,40 +24,17 @@ const Navigation = () => {
           {/* Logo */}
           <Link href="/" className="group flex items-center">
             <Logo
-              variant="full"
-              height={isScrolled ? 28 : 34}
+              variant="compact"
+              height={isScrolled ? 38 : 44}
               className="transition-all duration-300 opacity-90 group-hover:opacity-100"
             />
           </Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-1">
-            {/* Games dropdown */}
-            <div className="relative group">
-              <button className="nav-link flex items-center gap-1.5">
-                Games
-                <svg className="w-3 h-3 opacity-50 group-hover:opacity-100 transition-all duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7"/>
-                </svg>
-              </button>
-              <div className="absolute top-full left-0 mt-1 w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-1 group-hover:translate-y-0">
-                <div className="glass-effect rounded-lg py-2 shadow-2xl">
-                  {games.map((game) => (
-                    <Link
-                      key={game.name}
-                      href={game.href}
-                      className="flex items-center justify-between px-4 py-2.5 text-neutral-400 hover:text-white hover:bg-white/5 transition-colors"
-                    >
-                      <span className="font-gaming text-xs">{game.name}</span>
-                      <span className="text-neutral-600 text-xs">{game.genre}</span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
-
+            <Link href="/games/the-brave-and-the-cold" className="nav-link nav-featured">The Brave and the Cold <span className="nav-live"/></Link>
+            <Link href="/games/the-brave-and-the-cold#development-log" className="nav-link">Field Notes</Link>
             <Link href="/studio" className="nav-link">Studio</Link>
-            <Link href="/faq"    className="nav-link">FAQ</Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -85,20 +56,9 @@ const Navigation = () => {
           isMobileMenuOpen ? 'max-h-96 opacity-100 mt-4' : 'max-h-0 opacity-0'
         }`}>
           <div className="glass-effect rounded-lg p-4 space-y-1">
-            {games.map((game) => (
-              <Link
-                key={game.name}
-                href={game.href}
-                className="flex items-center justify-between px-3 py-2.5 rounded-md text-neutral-400 hover:text-white hover:bg-white/5 transition-colors"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                <span className="font-gaming text-xs">{game.name}</span>
-                <span className="text-neutral-600 text-xs">{game.genre}</span>
-              </Link>
-            ))}
-            <hr className="divider my-2"/>
             <Link href="/studio" className="block px-3 py-2.5 rounded-md text-neutral-400 hover:text-white hover:bg-white/5 transition-colors text-sm" onClick={() => setIsMobileMenuOpen(false)}>Studio</Link>
-            <Link href="/faq"    className="block px-3 py-2.5 rounded-md text-neutral-400 hover:text-white hover:bg-white/5 transition-colors text-sm" onClick={() => setIsMobileMenuOpen(false)}>FAQ</Link>
+            <Link href="/games/the-brave-and-the-cold" className="block px-3 py-2.5 rounded-md text-neutral-400 hover:text-white hover:bg-white/5 transition-colors text-sm" onClick={() => setIsMobileMenuOpen(false)}>The Brave and the Cold</Link>
+            <Link href="/games/the-brave-and-the-cold#development-log" className="block px-3 py-2.5 rounded-md text-neutral-400 hover:text-white hover:bg-white/5 transition-colors text-sm" onClick={() => setIsMobileMenuOpen(false)}>Field Notes</Link>
           </div>
         </div>
       </div>

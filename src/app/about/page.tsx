@@ -1,5 +1,5 @@
-const page = () => {
-  return <div>About</div>;
-};
+import { redirect } from "next/navigation";
 
-export default page;
+export default function About() {
+  redirect("/studio");
+}

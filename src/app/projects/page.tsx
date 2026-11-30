@@ -1,5 +1,5 @@
-const page = () => {
-  return <div>Projects GAME LINK Link to Games</div>;
-};
+﻿import { redirect } from "next/navigation";
 
-export default page;
+export default function Projects() {
+  redirect("/games/the-brave-and-the-cold");
+}

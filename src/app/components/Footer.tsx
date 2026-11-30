@@ -16,9 +16,9 @@ const Footer = () => {
 
           {/* Brand */}
           <div className="lg:col-span-2">
-            <Logo height={46} className="mb-5 opacity-85" />
+            <Logo height={82} className="mb-5 opacity-90" />
             <p className="text-neutral-500 text-sm leading-relaxed max-w-sm mb-6">
-              Independent game studio building worlds from darkness. Three titles in active development.
+              Independent game studio. Building worlds worth getting lost in.
             </p>
             {/* Social links */}
             <div className="flex items-center gap-3">
@@ -36,22 +36,12 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Games */}
+          {/* Featured project */}
           <div>
-            <h3 className="font-gaming text-xs text-white tracking-widest mb-5">GAMES</h3>
+            <h3 className="font-gaming text-xs text-white tracking-widest mb-5">FEATURED PROJECT</h3>
             <ul className="space-y-3">
-              {[
-                { name: 'GRIMTIDE',   href: '/games/grimtide',  sub: 'Co-op Survival' },
-                { name: 'IRONHAVEN',  href: '/games/ironhaven', sub: 'MMORPG' },
-                { name: 'GRIMBLIND',  href: '/games/grimblind', sub: 'Roguelike Poker' },
-              ].map((g) => (
-                <li key={g.name}>
-                  <Link href={g.href} className="group flex flex-col">
-                    <span className="text-neutral-400 group-hover:text-white transition-colors text-sm font-medium">{g.name}</span>
-                    <span className="text-neutral-600 text-xs">{g.sub}</span>
-                  </Link>
-                </li>
-              ))}
+              <li><Link href="/games/the-brave-and-the-cold" className="group flex flex-col"><span className="text-neutral-400 group-hover:text-white transition-colors text-sm font-medium">The Brave and the Cold</span><span className="text-neutral-600 text-xs">In Development</span></Link></li>
+              <li><Link href="/games/the-brave-and-the-cold#development-log" className="text-neutral-500 hover:text-white transition-colors text-xs">Field Notes</Link></li>
             </ul>
           </div>
 
