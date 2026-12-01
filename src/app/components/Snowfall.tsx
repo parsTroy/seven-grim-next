@@ -86,15 +86,15 @@ export default function Snowfall() {
       canvas.height = Math.round(height * pixelRatio);
       context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
 
-      const count = width < 600 ? 20 : 38;
+      const count = width < 600 ? 30 : 58;
       flakes = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        radius: 0.45 + Math.random() * 0.8,
-        speed: 7 + Math.random() * 12,
+        radius: 0.55 + Math.random() * 0.9,
+        speed: 8 + Math.random() * 13,
         drift: -2 + Math.random() * 4,
         phase: Math.random() * Math.PI * 2,
-        opacity: 0.14 + Math.random() * 0.22,
+        opacity: 0.22 + Math.random() * 0.24,
       }));
 
       if (motionPreference.matches) draw(0);
