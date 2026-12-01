@@ -409,6 +409,7 @@ body {
 .brave-hero {height:min(930px,100svh);min-height:690px;position:relative;overflow:hidden;background:#0a1012}
 .brave-hero-image {object-fit:cover;object-position:center 45%;filter:saturate(.8) brightness(.78);animation:hero-reveal 1.2s ease both}
 .hero-vignette {position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,10,11,.82),rgba(7,10,10,.47) 43%,transparent 82%),linear-gradient(0deg,#0b0e0e 0%,transparent 34%,rgba(6,9,10,.13) 100%)}
+.hero-snow {position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .brave-hero-copy {position:absolute;left:max(7vw,calc((100vw - 1360px)/2));right:7vw;bottom:12%;z-index:2;max-width:1000px}
 .eyebrow,.section-index,.hero-coordinate,.hero-frame-label,.dispatch-meta,.photo-index,.world-caption-index,.gamefile-serial,.gamefile-facts dt,.gallery-frame figcaption,.log-date {font-family:Arial,sans-serif;font-size:10px;letter-spacing:.2em;line-height:1.7;text-transform:uppercase;color:var(--brass)}
 .eyebrow {display:flex;align-items:center;gap:11px;color:#d1c5a6}.eyebrow-rule {width:32px;height:1px;background:var(--brass);opacity:.65}
@@ -420,7 +421,7 @@ body {
 .brass-button {display:inline-flex;gap:34px;align-items:center;border:1px solid #b7a071;padding:14px 17px;color:#e4d6b7;text-decoration:none;font-size:9px;letter-spacing:.16em;transition:background .2s,color .2s}
 .brass-button span,.text-link span,.all-notes span {font-size:15px;color:#c7b184}.brass-button:hover {background:#b7a071;color:#0b0e0e}
 .brass-button:hover span {color:inherit}.hero-coordinate {position:absolute;top:115px;right:7vw;color:#e6dec8;text-align:right;z-index:2}.hero-coordinate span {font-size:8px;color:#bbb8ab}
-.hero-frame-label {position:absolute;right:7vw;bottom:36px;writing-mode:vertical-rl;color:#c4b895;font-size:8px}
+.hero-frame-label {position:absolute;right:7vw;bottom:36px;z-index:2;writing-mode:vertical-rl;color:#c4b895;font-size:8px}
 .dispatch-intro,.studio-close {display:grid;grid-template-columns:.72fr 1.5fr 1.15fr;gap:7vw;padding:116px max(7vw,calc((100vw - 1360px)/2));border-bottom:1px solid var(--rule);align-items:start}
 .section-index {color:#9a988d;white-space:nowrap}.section-index span {color:#b7a071;padding:0 8px}
 .dispatch-intro h2,.dispatch-heading h2,.world-caption h2,.studio-close h2,.gamefile-overview h2,.gallery-head h2,.log-content h2,.closing-frame h2 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(43px,6.3vw,82px);line-height:.98;letter-spacing:-.05em;font-weight:400;color:#ece9df;margin:22px 0}

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navigation from './components/Navigation';
 import Footer from './components/Footer';
+import Snowfall from './components/Snowfall';
 import { constructMetaData } from '@/lib/utils';
 
 export const metadata: Metadata = constructMetaData({
@@ -23,6 +24,7 @@ export default function Home() {
     <section className="brave-hero">
       <Image src="/brave-watchtower.png" alt="A watchtower stands beneath the northern lights" fill priority sizes="100vw" className="brave-hero-image" />
       <div className="hero-vignette" />
+      <Snowfall />
       <div className="hero-coordinate">61° 10′ N &nbsp;·&nbsp; 149° 54′ W<br/><span>FIELD RECORD / 7G / 01</span></div>
       <div className="brave-hero-copy">
         <p className="eyebrow"><span className="live-dot"/> A 7GRIM STUDIO PRODUCTION <span className="eyebrow-rule"/> IN DEVELOPMENT</p>
